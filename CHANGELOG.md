@@ -2,6 +2,14 @@
 
 All notable changes to `laravel-short-schedule` will be documented in this file
 
+## 1.7.1 - 2026-11-30
+
+### What’s Changed
+
+- Fix the PHP 8.4+ implicit nullable parameter deprecation in `ShortSchedule::run()` by @mattiasgeniar in https://github.com/spatie/laravel-short-schedule/pull/100.
+
+**Full Changelog**: https://github.com/spatie/laravel-short-schedule/compare/1.7.0...1.7.1
+
 ## 1.7.0 - 2026-03-26
 
 ### What's Changed
